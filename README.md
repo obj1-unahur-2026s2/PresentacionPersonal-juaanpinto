@@ -4,10 +4,13 @@
 ## Presentación Personal
 
 ### Datos Personales
-- Mi nombre es:
-- Vivo en
+- Mi nombre es: Juan Pablo Pinto
+- Vivo en Merlo
 
 
 ### Otra Información
 - Este es mi primer contacto con github
-- Tengo un gato que se llama Timoteol
+- Tengo 3 perros, Apolo, Chuky y Olivia
+![Apolo](./Apolo.jpeg)
+![Chuky](./Chuky.jpeg)
+![Olivia](./Olivia.jpeg)
